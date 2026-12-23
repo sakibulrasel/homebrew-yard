@@ -1,0 +1,13 @@
+{
+  "version": "0.1.0",
+  "description": "Build, sign and ship iOS apps from Windows, Linux or macOS",
+  "homepage": "https://launchyard.infotech.center",
+  "license": "MIT OR Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/sakibulrasel/homebrew-yard/releases/download/v0.1.0/yard-0.1.0-windows-x86_64.zip",
+      "hash": "7e117b81df329e713e920cc387560912a7558eeed3b912f7a6991ae7fffe0674"
+    }
+  },
+  "bin": "yard.exe"
+}
